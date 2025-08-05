@@ -1,0 +1,54 @@
+[JSONUTIL] 2025/08/05 17:36:53 main.go:68: 程序启动
+[JSONUTIL] 2025/08/05 17:38:20 main.go:77: 解析错误: JSON 解析失败: json: cannot unmarshal string into Go struct field Person.age of type int
+[JSONUTIL] 2025/08/05 17:38:20 main.go:89: 除法 panic: 捕获 panic: runtime error: integer divide by zero
+堆栈:
+goroutine 1 [running]:
+runtime/debug.Stack()
+	D:/golang_sdk/go/src/runtime/debug/stack.go:24 +0x5e
+main.divideWithRecover.func1()
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:60 +0x3d
+panic({0xcb1140?, 0xd872d0?})
+	D:/golang_sdk/go/src/runtime/panic.go:770 +0x132
+main.riskyDivide(...)
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:53
+main.divideWithRecover(0xcf0c58?, 0xc000098010?)
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:63 +0xa5
+main.main()
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:87 +0x4a5
+[JSONUTIL] 2025/08/05 17:38:20 main.go:95: 程序结束
+[JSONUTIL] 2025/08/05 17:39:33 main.go:68: 程序启动
+[JSONUTIL] 2025/08/05 17:40:50 main.go:77: 解析错误: age 范围错误
+[JSONUTIL] 2025/08/05 17:40:50 main.go:89: 除法 panic: 捕获 panic: runtime error: integer divide by zero
+堆栈:
+goroutine 1 [running]:
+runtime/debug.Stack()
+	D:/golang_sdk/go/src/runtime/debug/stack.go:24 +0x5e
+main.divideWithRecover.func1()
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:60 +0x3d
+panic({0x1e1140?, 0x2b72d0?})
+	D:/golang_sdk/go/src/runtime/panic.go:770 +0x132
+main.riskyDivide(...)
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:53
+main.divideWithRecover(0x220c58?, 0xc000098010?)
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:63 +0xa5
+main.main()
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:87 +0x4a5
+[JSONUTIL] 2025/08/05 17:40:50 main.go:95: 程序结束
+[JSONUTIL] 2025/08/05 17:41:29 main.go:68: 程序启动
+[JSONUTIL] 2025/08/05 17:42:11 main.go:80: 解析成功: {Name:Alice Age:30}
+[JSONUTIL] 2025/08/05 17:42:11 main.go:89: 除法 panic: 捕获 panic: runtime error: integer divide by zero
+堆栈:
+goroutine 1 [running]:
+runtime/debug.Stack()
+	D:/golang_sdk/go/src/runtime/debug/stack.go:24 +0x5e
+main.divideWithRecover.func1()
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:60 +0x3d
+panic({0x281140?, 0x3572d0?})
+	D:/golang_sdk/go/src/runtime/panic.go:770 +0x132
+main.riskyDivide(...)
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:53
+main.divideWithRecover(0x2c0c58?, 0xc000066018?)
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:63 +0xa5
+main.main()
+	D:/gworks/src/gostudy/day6_jsonutil/main.go:87 +0x4a5
+[JSONUTIL] 2025/08/05 17:42:11 main.go:95: 程序结束
